@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Розклад уроків</string>
+    <string name="widget_description">Компактний віджет поточного та наступного уроку</string>
+</resources>
